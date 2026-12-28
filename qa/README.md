@@ -105,5 +105,5 @@ Verified against the local ZCode installation (2026-12-28):
 
 The evidence behind each design decision (role split, gates and caps, black-box authoring,
 mechanical evidence, integrity controls) is collected in the change's
-[design.md](../openspec/changes/add-qa-agent-roles/design.md) — see its *Research grounding*
+[design.md](../openspec/changes/archive/2026-12-28-add-qa-agent-roles/design.md) — see its *Research grounding*
 table (~90 primary sources, marks for what was opened and read).

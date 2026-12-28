@@ -44,5 +44,7 @@ and complementary.
 ## OpenSpec work
 
 Project specs and changes are managed with OpenSpec under `openspec/` (see
-`openspec/config.yaml`). The active change `add-qa-agent-roles` has its proposal, design,
-delta specs and task list under `openspec/changes/add-qa-agent-roles/`.
+`openspec/config.yaml`). The six QA capability specs live under `openspec/specs/qa/`.
+The change that introduced them, `add-qa-agent-roles`, is archived with its proposal,
+design, delta specs and task list under
+`openspec/changes/archive/2026-12-28-add-qa-agent-roles/`.
