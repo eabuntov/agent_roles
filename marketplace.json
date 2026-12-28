@@ -1,0 +1,13 @@
+{
+  "name": "agent-roles",
+  "owner": {
+    "name": "eabuntov"
+  },
+  "plugins": [
+    {
+      "name": "qa",
+      "source": "./qa",
+      "description": "Specialised QA agent roles: lead, strategist, author, reviewer, explorer, triage"
+    }
+  ]
+}
