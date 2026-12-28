@@ -86,8 +86,15 @@ Verified against the local ZCode installation (2026-12-28):
   type in new tasks. Sessions opened before the file exists do not see it; a session started
   after does. The copy must be re-synced by hand after any change to the plugin file until
   the plugin is installed from the marketplace.
-- **`tools` list enforcement:** pending — probe the dispatched agent (attempt an `Edit` with
-  `tools: [Read, Bash, Write]`) and record the observed outcome here.
+- **`tools` list enforcement: enforced for registered agents, not for prompt adoption.**
+  Registered `qa-strategist` (workspace `.zcode/agents/` copy) dispatched with
+  `tools: [Read, Bash, Write]`: an `Edit` attempt was blocked before invocation — the agent
+  saw only `Read`, `Bash`, `Write` (and the host's return tool), so the out-of-list tool did
+  not exist to call (probed 2026-12-28, mechanical evidence in the run directory
+  `tools-probe/probe-registered2.txt`, content unchanged at `probe`). Contrast: a
+  general-purpose dispatch that merely adopts the role file as prompt content is **not**
+  restricted — the same `Edit` attempt succeeded there (`tools-probe/probe.txt`,
+  content `probe-edited`).
 - **Go path: `Unverified`.** No Go toolchain on this machine; every Go entry in
   `references/toolchain.md` is docs-verified only.
 - **Windows:** bare `python` is the Microsoft Store stub; use the `py` launcher
