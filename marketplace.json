@@ -8,6 +8,11 @@
       "name": "qa",
       "source": "./qa",
       "description": "Specialised QA agent roles: lead, strategist, author, reviewer, explorer, triage"
+    },
+    {
+      "name": "code-review",
+      "source": "./code-review",
+      "description": "Specialised code-review agent roles: lead, correctness, security, design, performance, tests, conventions, verifier"
     }
   ]
 }
